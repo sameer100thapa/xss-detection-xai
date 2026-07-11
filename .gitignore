@@ -216,3 +216,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Large processed data files (regenerate via notebooks instead)
+data/processed/*.npy
+data/processed/*.pkl
