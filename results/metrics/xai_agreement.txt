@@ -1,0 +1,7 @@
+Top-15 SHAP feature agreement between XGBoost and Decision Tree:
+XGBoost top 15: [' ', ' <', '(', '1)', '=', '>', 'h', 'i', 'js_keyword_count', 'la', 'le', 'length', 't(', 'tag_density', 'ti']
+
+Decision Tree top 15: [' ', ' <', '//', ':', '>', 'c=', 'ed', 'i', 'id', 'na', 'oc', 'rl', 't(', 'ty', 'va']
+
+Overlap: [' ', ' <', '>', 'i', 't(']
+Agreement rate: 33.3%
