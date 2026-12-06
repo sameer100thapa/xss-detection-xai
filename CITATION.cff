@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Explainable XSS detection: efficiency, explainability and cross-dataset validation"
+authors:
+  - family-names: Thapa
+    given-names: Sameer
+    affiliation: "University of the West of Scotland, London Campus"
+  - family-names: Ujjan
+    given-names: Raja
+    affiliation: "University of the West of Scotland, London Campus"
+  - family-names: Thankappan
+    given-names: Manesh
+    affiliation: "University of the West of Scotland, London Campus"
+repository-code: "https://github.com/sameer100thapa/xss-detection-xai"
+preferred-citation:
+  type: article
+  title: "Developing an Explainable AI Framework for Detecting Cross-Site Scripting Attacks in Web Applications"
+  authors:
+    - family-names: Thapa
+      given-names: Sameer
+    - family-names: Ujjan
+      given-names: Raja
+    - family-names: Thankappan
+      given-names: Manesh
+  year: 2026
