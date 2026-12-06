@@ -25,6 +25,4 @@ The `.pkl` files were created with the package versions listed in
 | Mereani and Howe (Dataset A), file `Payloads.csv`, 43,217 records | https://github.com/fmereani/Cross-Site-Scripting-XSS | 15 Nov 2026 |
 | shengqin/web-attacks (Dataset B), test and validate splits, 11,046 records | https://huggingface.co/datasets/shengqin/web-attacks | 15 Nov 2026 |
 
-The redistribution terms of the two external datasets were not verified,
-so only hashes of their contents, labels and overlap flags are provided
-(see `results/predictions/`).
+The redistribution terms of the two external datasets were not verified, so only hashes of their contents, labels and overlap flags are provided (see results/external_datasets/). Prediction files in results/predictions/ contain hashed text, true and predicted labels and model scores.
