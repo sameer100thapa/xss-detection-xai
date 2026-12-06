@@ -64,7 +64,7 @@ Figures 1, 3, 4, 6 and 7 are diagrams drawn outside the notebooks.
 
 ## Environment
 
-The package versions of the final environment are listed in `environment/requirements_freeze_colab.txt`
+The package versions of the final environment are listed in `requirements_freeze_colab.txt`
 (Google Colab, CPU only). The original run (Table 5 and the SHAP/LIME analysis) and the isolated-process
 timing measurements used earlier Colab installations whose versions were not recorded (paper Section 3.9).
 `requirements.txt` is only what the quick check needs (numpy, pandas).
