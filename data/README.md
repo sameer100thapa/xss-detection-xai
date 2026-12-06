@@ -28,8 +28,3 @@ The `.pkl` files were created with the package versions listed in
 The redistribution terms of the two external datasets were not verified,
 so only hashes of their contents, labels and overlap flags are provided
 (see `results/predictions/`).
-
-## Checksums
-
-`checksums.sha256` lists SHA-256 checksums of the original downloaded files.
-Compare them with your own downloads to confirm you have the same data.
