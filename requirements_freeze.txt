@@ -1,0 +1,7 @@
+# Final-environment package versions recorded in the paper (Section 3.9)
+scikit-learn==1.6.1
+xgboost==3.4.1
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+lime==0.2.0.1
