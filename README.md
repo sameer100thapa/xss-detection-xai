@@ -37,12 +37,15 @@ The files in `results/predictions/` are produced from the notebook exports:
 
 1. Run `notebooks/15_feature_ablation.ipynb`. It writes `export/predictions_{test,datasetA,datasetB}.csv`
    (these contain raw payload text and are not committed).
-2. Run `python scripts/make_hashed_predictions.py`. It replaces the text by its SHA-256 hash and adds the
-   `wikihow` flag used for the diagnostic of Section 4.3.3.
+2. Run `python scripts/make_hashed_predictions.py`. It writes `results/predictions/` with a dataset
+   identifier, the SHA-256 hash of the text, the true label, and the predicted label and model score of every
+   model and feature set. It also adds the `wikihow` flag used for the diagnostic of Section 4.3.3.
+3. Run `notebooks/14_external_checks.ipynb`, then `python scripts/make_external_hashes.py`. It writes
+   `results/external_datasets/` with content hashes, labels and overlap flags for Datasets A and B.
 
 ## Full reproduction
 
-1. Download the datasets (sources and access dates in `data/README.md`; checksums in `data/checksums.sha256`).
+1. Download the datasets (sources and access dates in `data/README.md`).
 2. Run the notebooks in `notebooks/` in numeric order. Seeds are fixed (42). Latency and memory depend on
    hardware, so expect run-to-run variation (paper Section 3.9).
 3. The table below maps paper items to notebooks.
@@ -64,7 +67,7 @@ Figures 1, 3, 4, 6 and 7 are diagrams drawn outside the notebooks.
 
 ## Environment
 
-The package versions of the final environment are listed in `environment/requirements_freeze_colab.txt`
+The package versions of the final environment are listed in `requirements_freeze.txt`
 (Google Colab, CPU only). The original run (Table 5 and the SHAP/LIME analysis) and the isolated-process
 timing measurements used earlier Colab installations whose versions were not recorded (paper Section 3.9).
 `requirements.txt` is only what the quick check needs (numpy, pandas).
@@ -72,8 +75,11 @@ timing measurements used earlier Colab installations whose versions were not rec
 ## Data
 
 Kaggle XSS dataset (13,686 records), Mereani and Howe dataset (43,217 records) and
-`shengqin/web-attacks` (Hugging Face; 11,046 records). See `data/README.md`. The repository does not
-redistribute the two external datasets; it provides hashed predictions and scripts instead.
+`shengqin/web-attacks` (Hugging Face; 11,046 records). See `data/README.md`.
+The original and normalized text of every Kaggle record is in
+`data/processed/kaggle_split_original_and_normalized.csv`. The two external datasets are not
+redistributed: `results/external_datasets/` holds content hashes, labels and overlap flags, and the notebooks
+rebuild the evaluation sets from the original sources.
 
 ## Limitations
 
