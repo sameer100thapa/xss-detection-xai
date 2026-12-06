@@ -71,8 +71,12 @@ def main():
             failures.append(f"{tag}: {len(df)} records, paper {N[tag]}")
         if int(df["label"].sum()) != MAL[tag]:
             failures.append(f"{tag}: {int(df['label'].sum())} malicious, paper {MAL[tag]}")
-        if df["sha256"].duplicated().any():
-            failures.append(f"{tag}: duplicate payload hashes")
+        n_dup = int(df["sha256"].duplicated().sum())
+        # Section 3.2: normalization created five duplicate payloads in the Kaggle data, so the
+        # Kaggle test partition may repeat a hash; Datasets A and B are de-duplicated after normalization.
+        limit = 5 if tag == "test" else 0
+        if n_dup > limit:
+            failures.append(f"{tag}: {n_dup} duplicate payload hashes (allowed: {limit})")
     print(f"Records  test={len(data['test']):,}  Dataset A={len(data['datasetA']):,}  "
           f"Dataset B={len(data['datasetB']):,}")
 
