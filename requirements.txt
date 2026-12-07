@@ -1,0 +1,3 @@
+# Quick check (scripts/reproduce_table8.py and scripts/make_hashed_predictions.py)
+numpy>=1.26
+pandas>=2.2
